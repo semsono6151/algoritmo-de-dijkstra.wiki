@@ -2,10 +2,12 @@ grafo = {'Aresta1':{'Aresta2':1,'Aresta3':222},
          'Aresta2':{'Aresta3':44},        
          'Aresta3':{'Aresta1':2,'Aresta4':104},
          'Aresta4':{'Aresta3':76}}
+
 #Caminho 1: Aresta1 - Aresta2 = 1
         #   Aresta2 - Aresta3 = 45
         #   Aresta3 - Aresta4 = 104 
         #                     = 149
+
 def dijkstra(grafo,inicio,fim):
     menor_caminho = {}
     antecessor = {}
@@ -41,6 +43,5 @@ def dijkstra(grafo,inicio,fim):
     if menor_caminho[fim] != infinito:
         print('distancia do menor caminho é '+str(menor_caminho[fim]))
         print('o caminho é '+ str(caminho))
-
 
 dijkstra(grafo,'Aresta1','Aresta4')
